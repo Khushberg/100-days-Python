@@ -1,1 +1,76 @@
-# 100-days-Python
+# 100 Days of Code - Python
+Welcome to my Python learning journey! 🚀
+
+This repository contains all the projects I build while completing Dr. Angela Yu's 100 Days of Code: The Complete Python Pro Bootcamp.
+
+## About
+I am documenting my progress through the course by uploading each day's project along with:
+* Source-code
+* Project-specific README files
+* Listing out files in each directory
+* Concepts Learned
+* Key Takeaways
+* Challenges Faced
+
+I want to become a Data Scientist in near future,It
+is a big goal,And i will try my best to achieve it
+## Progress
+
+Current Progress: 20/100 Days Completed
+
+| Day    | Project Name                      | Status                                 |
+|--------|-----------------------------------|----------------------------------------|
+| 01     | Band Name Generator               | ✅ Completed                            |
+| 02     | Tip Calculator                    | ✅ Completed                            |
+| 03     | Treasure Island                   | ✅ Completed                            |
+| 04     | Rock Paper Scissors Game          | ✅ Completed                            |
+| 05     | Password Generator                | ✅ Completed                            |
+| 06     | Work with Karel - the Robot       | ✅ Completed on Reeborg's World website |
+| 07     | Hangman Game                      | ✅ Completed                            |
+| 08     | Caesar Cipher Project             | ✅ Completed                            |
+| 09     | Blind Auction Project             | ✅ Completed                            |
+| 10     | Calculator Project                | ✅ Completed                            |
+| 11     | Blackjack Game                    | ✅ Completed                            |
+| 12     | Number Guessing Game              | ✅ Completed                            |
+| 13     | Tips for Debugging                | ⏩ Lecture only                         |
+| 14     | Higher Lower Game                 | ✅ Completed                            |
+| 15     | Coffee Machine Project            | ✅ Completed                            |
+| 16     | Coffee Machine Project with OOP   | ✅ Completed                            |
+| 17     | Quiz Game OOP                     | ✅ Completed                            |
+| 18     | Hirst Painting                    | ✅ Completed                            |
+| 19     | Turtle Race Game                  | ✅ Completed                            |
+| 20, 21 | Snake Game (Built over both days) | 🔃 In Progress                         |
+
+
+## Repository Structure
+
+Day01-Band-Name-Generator/
+<br>
+Day02-Tip-Calculator/
+<br>
+...
+<br>
+Day100-Capstone Project/
+
+## Technologies Used
+
+* Python
+* PyCharm
+* Text Files
+
+
+## Technologies Learnt by now
+* Python data structures -- lists, dictionaries and tuples
+* the random module
+* PrettyTable module
+* turtle module
+
+## Course
+
+This repository follows:
+
+Dr. Angela Yu's
+100 Days of Code: The Complete Python Pro Bootcamp[Udemy]
+
+## Learner
+Thakkar Khush
